@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+results/_gif_frames/
+results/top_config_gifs/_gif_frames/
+results/correction_trades.csv
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
